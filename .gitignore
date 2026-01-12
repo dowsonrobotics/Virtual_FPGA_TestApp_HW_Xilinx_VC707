@@ -1,0 +1,68 @@
+# .gitignore - bluespec
+
+# archive files
+*.bz2
+*.gz
+*.zip
+*.tar
+
+# bsc compiler
+*.ba
+*.bo
+
+# c/c++
+*.cxx
+*.h
+# compiled object files
+*.o
+
+# verilog
+
+
+# common
+log
+*.log
+
+build/
+build_b/
+build_v/
+C_for_bsim/
+exe_*
+out
+out.so
+out_v
+
+*.dot
+
+*.vcd
+
+# emacs
+*~
+*#
+
+# jetbrains ide
+*.iml
+.idea/
+
+# vendor
+vendor/*.lock.hjson
+vendor/bsc-contrib_Libraries/
+vendor/Virtual_FPGA_L1/
+
+# inclusions
+!bin/setup.sh
+!bin/.aliases.sh
+!*.tar.gz
+
+# folders
+archive/
+
+# Operating system files
+*~
+~*.*
+.DS_Store
+[Dd]esktop.ini
+Thumbs.db
+**/*encryptable
+**/*Zone.Identifier
+
